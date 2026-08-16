@@ -1,0 +1,18 @@
+{
+  "name": "dsh-wechat-bridge",
+  "version": "0.1.0",
+  "description": "Bridge WeChat (Tencent official iLink Bot API) to DeepSeek Harness local HTTP API, following the OpenClaw weixin channel pattern",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/bridge.mjs",
+    "login": "node src/bridge.mjs --login"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

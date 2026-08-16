@@ -1,0 +1,23 @@
+{
+  "dsh": {
+    "baseUrl": "http://127.0.0.1:3080",
+    "cwd": "/path/to/your/workspace",
+    "turnTimeoutMs": 1800000,
+    "rpcTimeoutMs": 20000
+  },
+  "wechat": {
+    "botAgent": "DSH-WeChat-Bridge/1.0.0",
+    "botType": "3",
+    "apiBaseUrl": "https://ilinkai.weixin.qq.com"
+  },
+  "behavior": {
+    "typing": true,
+    "replyChunkSize": 1500,
+    "approvalMode": "forward",
+    "ignoreGroupMessages": true,
+    "allowedUserIds": []
+  },
+  "paths": {
+    "stateFile": "state.json"
+  }
+}

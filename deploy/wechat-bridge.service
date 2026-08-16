@@ -1,0 +1,19 @@
+[Unit]
+Description=WeChat iLink bridge to DSH
+After=network-online.target dsh-web.service
+Wants=network-online.target
+Requires=dsh-web.service
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/wechat-bridge
+Environment=HOME=/home/ubuntu
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/local/bin/node /home/ubuntu/wechat-bridge/src/bridge.mjs
+Restart=always
+RestartSec=5
+StandardOutput=append:/home/ubuntu/wechat-bridge/bridge.log
+StandardError=append:/home/ubuntu/wechat-bridge/bridge.log
+
+[Install]
+WantedBy=multi-user.target

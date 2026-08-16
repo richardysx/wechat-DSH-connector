@@ -1,0 +1,16 @@
+[Unit]
+Description=DeepSeek Harness web API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu
+Environment=HOME=/home/ubuntu
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/local/bin/dsh --profile web --port 3080
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

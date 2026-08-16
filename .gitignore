@@ -1,0 +1,9 @@
+node_modules/
+state.json
+config.json
+login-qr.png
+login-url.txt
+*.log
+.DS_Store
+credentials.json
+.credentials.yaml
